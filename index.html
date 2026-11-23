@@ -3,187 +3,207 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BelajarKu — Soal SMP Kelas 9</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<title>BelajarKu SMP — Soal Kelas 9</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Balsamiq+Sans:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#F6F5F1;--card:#fff;--card2:#FFFEFA;--border:rgba(15,23,42,.08);--text:#141A22;--muted:#5A6A7F;--muted2:#8A99AD;--accent:#0B8A6B;--accent2:#10B981;--gold:#C9A24A;--blue:#2563EB;--purple:#7C3AED;--orange:#EA580C;--pink:#DB2777;--red:#DC2626;--radius:20px;--shadow:0 12px 40px rgba(15,23,42,.08)}
-[data-theme="dark"]{--bg:#0B0F14;--card:rgba(255,255,255,.05);--card2:rgba(255,255,255,.07);--border:rgba(255,255,255,.10);--text:#F2F4F7;--muted:#9AA7B8;--muted2:#6B7A8F;--shadow:0 12px 40px rgba(0,0,0,.35)}
-body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;transition:.3s}
-body::before{content:'';position:fixed;inset:0;background:radial-gradient(600px 400px at 10% 0%,rgba(16,185,129,.12),transparent 60%),radial-gradient(600px 400px at 90% 20%,rgba(232,196,124,.14),transparent 60%);pointer-events:none;z-index:0}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px 60px;position:relative;z-index:1}
+:root{
+  --navy:#0A2A5E; --navy2:#122F6B; --navy3:#1A3E85;
+  --red:#E11D2F; --red2:#FF2D3F; --gold:#FFC107; --gold2:#FFE08A;
+  --bg:#EEF2F7; --card:#fff; --border:#D8E0EC; --text:#0A2A5E; --muted:#5A6A85; --muted2:#8A99AD;
+  --radius:20px; --shadow:0 12px 32px rgba(10,42,94,.10);
+}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:
+  radial-gradient(500px 300px at 0% 0%, rgba(10,42,94,.12), transparent 60%),
+  radial-gradient(500px 300px at 100% 0%, rgba(225,29,47,.08), transparent 60%),
+  radial-gradient(600px 400px at 50% 100%, rgba(255,193,7,.10), transparent 60%);
+  pointer-events:none;z-index:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px 60px;position:relative;z-index:1}
 button,input,select{font-family:inherit}
 .hidden{display:none!important}
 
-/* NAV */
-.nav{position:sticky;top:0;z-index:100;background:rgba(246,245,241,.85);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
-[data-theme="dark"] .nav{background:rgba(11,15,20,.8)}
-.nav-in{max-width:1080px;margin:0 auto;padding:0 20px;height:68px;display:flex;align-items:center;justify-content:space-between}
-.logo{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--text)}
-.logo-ic{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#0B8A6B,#10B981 55%,#E8C47C);display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Fraunces',serif;font-size:22px;font-weight:700}
-.logo b{font-family:'Fraunces',serif;font-size:20px;line-height:1}.logo small{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:700}
-.nav-right{display:flex;gap:8px;align-items:center}
-.icon-btn{width:42px;height:42px;border-radius:12px;border:1px solid var(--border);background:var(--card);cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--muted)}
-.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#10B981,#E8C47C);display:flex;align-items:center;justify-content:center;font-weight:800;color:#0B0F14;cursor:pointer}
+/* ===== HEADER SEKOLAH ===== */
+.topbar{background:var(--navy);color:#fff;position:sticky;top:0;z-index:100;box-shadow:0 4px 20px rgba(10,42,94,.35)}
+.topbar-in{max-width:1100px;margin:0 auto;padding:0 20px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.school{display:flex;gap:12px;align-items:center}
+.badge-osis{width:48px;height:48px;border-radius:50%;background:#fff;border:3px solid var(--gold);display:flex;align-items:center;justify-content:center;font-size:22px;position:relative;flex-shrink:0;box-shadow:0 0 0 3px rgba(255,255,255,.15)}
+.badge-osis::after{content:'★';position:absolute;bottom:-6px;right:-4px;background:var(--red);color:#fff;width:18px;height:18px;border-radius:50%;font-size:10px;display:flex;align-items:center;justify-content:center;border:2px solid #fff}
+.school b{font-family:'Fraunces',serif;font-size:20px;line-height:1;letter-spacing:-.3px}
+.school b span{color:var(--gold)}
+.school small{display:block;font-size:10px;letter-spacing:2.2px;text-transform:uppercase;color:#B9C6E8;font-weight:700;margin-top:3px}
+.top-actions{display:flex;gap:8px;align-items:center}
+.pill-top{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);color:#fff;padding:8px 12px;border-radius:99px;font-size:12px;font-weight:700;display:flex;gap:6px;align-items:center}
+.btn-top{background:#fff;color:var(--navy);border:none;padding:9px 16px;border-radius:99px;font-weight:800;font-size:12px;cursor:pointer;display:flex;gap:6px;align-items:center}
+.btn-top.red{background:var(--red);color:#fff}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#fff,#FFC107);border:3px solid #fff;display:flex;align-items:center;justify-content:center;font-weight:900;color:var(--navy);cursor:pointer;font-size:16px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
 
-/* HERO */
-.hero{padding:32px 0 20px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-end}
-.hero h1{font-family:'Fraunces',serif;font-size:38px;line-height:1.05;letter-spacing:-.8px}.hero h1 em{font-style:italic;color:var(--accent)}
-.hero p{color:var(--muted);margin-top:10px;max-width:560px;line-height:1.6;font-size:14px}
-.badge{display:inline-flex;gap:6px;align-items:center;background:#FEF3C7;color:#92400E;border:1px solid #FDE68A;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;margin-bottom:12px}
-[data-theme="dark"] .badge{background:rgba(232,196,124,.12);color:#F5D9A0;border-color:rgba(232,196,124,.25)}
-.btn{border:none;cursor:pointer;border-radius:99px;padding:12px 20px;font-weight:700;font-size:13px;display:inline-flex;gap:8px;align-items:center;transition:.2s}
-.btn-p{background:linear-gradient(135deg,#0B8A6B,#10B981);color:#fff;box-shadow:0 8px 20px rgba(16,185,129,.28)}
-.btn-p:hover{transform:translateY(-1px)}
-.btn-g{background:var(--card);border:1px solid var(--border);color:var(--text)}
-.btn-gold{background:linear-gradient(135deg,#C9A24A,#E8C47C);color:#1A1200}
-.btn-sm{padding:9px 15px;font-size:12px}
-.progress-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);min-width:280px}
-.progress-card h4{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
-.progress-card b{font-size:28px;font-family:'Fraunces',serif}
-.bar{height:8px;background:var(--border);border-radius:99px;overflow:hidden;margin:10px 0 6px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#0B8A6B,#10B981,#E8C47C);border-radius:99px;transition:.5s}
-.progress-card p{font-size:12px;color:var(--muted)}
+/* ===== HERO SERAGAM ===== */
+.hero{margin:22px 0 18px;background:linear-gradient(135deg,#0A2A5E 0%,#122F6B 45%,#1A3E85 100%);border-radius:28px;padding:28px; color:#fff; position:relative;overflow:hidden;display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;align-items:center;box-shadow:0 20px 40px rgba(10,42,94,.25)}
+.hero::before{content:'📚';position:absolute;right:20px;top:-10px;font-size:120px;opacity:.10;transform:rotate(10deg)}
+.hero::after{content:'';position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,#E11D2F 0%,#FFC107 50%,#E11D2F 100%)}
+.hero-left{max-width:620px;position:relative;z-index:1}
+.hero-badge{display:inline-flex;gap:6px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700}
+.hero-badge i{color:var(--gold)}
+.hero h1{font-family:'Fraunces',serif;font-size:38px;line-height:1.05;margin:14px 0 10px;letter-spacing:-.8px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{color:#CBD5E8;font-size:14px;line-height:1.6;max-width:520px}
+.hero-btns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.btn{border:none;cursor:pointer;border-radius:99px;padding:13px 20px;font-weight:800;font-size:13px;display:inline-flex;gap:8px;align-items:center;transition:.2s}
+.btn-white{background:#fff;color:var(--navy);box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.btn-white:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 8px 20px rgba(225,29,47,.35)}
+.btn-gold{background:var(--gold);color:#1A1200}
+.btn-ghost{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff}
+.mascot{background:#fff;border-radius:20px;padding:16px;width:260px;text-align:center;position:relative;z-index:1;box-shadow:0 12px 24px rgba(0,0,0,.2)}
+.mascot .emo{font-size:48px;line-height:1}
+.mascot b{color:var(--navy);font-family:'Fraunces',serif;font-size:18px;display:block;margin:6px 0 2px}
+.mascot p{color:#5A6A85;font-size:12px;line-height:1.5}
+.mascot .stars{color:var(--gold);font-size:14px;letter-spacing:2px;margin-top:8px}
+.progress-mini{height:8px;background:#EEF2F7;border-radius:99px;overflow:hidden;margin-top:10px}.progress-mini i{display:block;height:100%;background:linear-gradient(90deg,#0A2A5E,#E11D2F,#FFC107);border-radius:99px;transition:.5s}
 
-/* TABS */
-.tabs{display:flex;gap:4px;background:var(--card);border:1px solid var(--border);padding:4px;border-radius:99px;width:fit-content;margin:8px 0 18px}
-.tab{border:none;background:transparent;padding:10px 18px;border-radius:99px;font-weight:700;font-size:13px;color:var(--muted);cursor:pointer}
-.tab.active{background:var(--text);color:var(--bg)}
+/* ===== TABS ===== */
+.tabs{display:flex;gap:4px;background:#fff;border:1px solid var(--border);padding:4px;border-radius:99px;width:fit-content;margin:6px 0 18px;box-shadow:var(--shadow)}
+.tab{border:none;background:transparent;padding:11px 18px;border-radius:99px;font-weight:800;font-size:13px;color:var(--muted);cursor:pointer}
+.tab.active{background:var(--navy);color:#fff}
 
-/* MAPEL GRID */
+/* ===== MAPEL ===== */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.mapel{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;cursor:pointer;transition:.2s;position:relative;overflow:hidden}
-.mapel:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--c)}
-.mapel::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c)}
+.mapel{background:#fff;border:2px solid var(--border);border-radius:22px;padding:20px;cursor:pointer;transition:.2s;position:relative;overflow:hidden}
+.mapel:hover{transform:translateY(-4px) rotate(-.3deg);box-shadow:0 16px 32px rgba(10,42,94,.14);border-color:var(--c)}
+.mapel::after{content:'';position:absolute;top:0;right:0;width:70px;height:70px;background:var(--c);opacity:.08;border-radius:0 0 0 70px}
 .mapel-top{display:flex;justify-content:space-between;align-items:flex-start}
-.mapel-ic{width:56px;height:56px;border-radius:16px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c);display:flex;align-items:center;justify-content:center;font-size:24px}
-.mapel .tag{font-size:11px;font-weight:800;padding:5px 10px;border-radius:99px;background:var(--border);color:var(--muted)}
-.mapel h3{font-size:18px;margin:14px 0 6px}.mapel p{font-size:13px;color:var(--muted);line-height:1.5;min-height:40px}
-.mapel-meta{display:flex;gap:14px;font-size:12px;color:var(--muted);margin:12px 0}
-.mapel-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:14px;border-top:1px solid var(--border)}
-.score{font-weight:800;font-size:13px}.score small{color:var(--muted);font-weight:500}
+.mapel-ic{width:60px;height:60px;border-radius:18px;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 8px 16px rgba(0,0,0,.15);border:3px solid #fff;outline:2px solid var(--c)}
+.mapel .kelas{font-size:11px;font-weight:900;padding:6px 10px;border-radius:99px;background:#EEF2F7;color:var(--navy);border:1px solid var(--border)}
+.mapel h3{font-size:18px;margin:14px 0 6px;color:var(--navy)}
+.mapel p{font-size:13px;color:var(--muted);line-height:1.5;min-height:40px}
+.mapel-meta{display:flex;gap:12px;font-size:12px;color:var(--muted);margin:12px 0}
+.mapel-meta span{background:#F6F8FB;border:1px solid var(--border);padding:5px 9px;border-radius:99px}
+.mapel-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:14px;border-top:2px dashed var(--border)}
+.score{font-weight:800;font-size:13px;color:var(--navy)}.score small{color:var(--muted);font-weight:500;display:block}
+.btn-mapel{background:var(--navy);color:#fff;border:none;padding:10px 16px;border-radius:99px;font-weight:800;font-size:12px;cursor:pointer;display:flex;gap:6px;align-items:center}
+.btn-mapel:hover{background:var(--red)}
 
-/* QUIZ */
-.quiz-head{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
-.quiz-head h2{font-size:18px}.quiz-head p{font-size:12px;color:var(--muted)}
-.timer{background:#FEF2F2;color:#DC2626;border:1px solid #FECACA;padding:8px 14px;border-radius:99px;font-weight:800;font-size:13px}
-[data-theme="dark"] .timer{background:rgba(248,113,113,.12);border-color:rgba(248,113,113,.3);color:#FCA5A5}
-.q-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
-.q-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
-.q-num{font-size:12px;font-weight:800;letter-spacing:1px;color:var(--accent);text-transform:uppercase}
-.q-dots{display:flex;gap:6px;flex-wrap:wrap}.q-dot{width:28px;height:28px;border-radius:50%;border:1px solid var(--border);background:var(--card);font-size:11px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.q-dot.done{background:#10B981;color:#fff;border-color:#10B981}.q-dot.wrong{background:#EF4444;color:#fff;border-color:#EF4444}.q-dot.active{border:2px solid var(--text)}
-.q-text{font-size:19px;font-weight:700;line-height:1.5;margin:10px 0 18px}
-.q-text .math{font-family:'Fraunces',serif;background:var(--border);padding:2px 10px;border-radius:8px}
+/* ===== QUIZ ===== */
+.quiz-head{background:#fff;border:2px solid var(--border);border-radius:20px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.quiz-head h2{font-size:18px;color:var(--navy)}.quiz-head p{font-size:12px;color:var(--muted)}
+.timer{background:#FEF2F2;color:#DC2626;border:2px solid #FECACA;padding:9px 14px;border-radius:99px;font-weight:900;font-size:13px}
+.q-card{background:#fff;border:2px solid var(--border);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+.q-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.q-num{font-size:12px;font-weight:900;letter-spacing:1px;color:var(--red);text-transform:uppercase}
+.q-dots{display:flex;gap:6px;flex-wrap:wrap}.q-dot{width:30px;height:30px;border-radius:50%;border:2px solid var(--border);background:#fff;font-size:11px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--navy)}
+.q-dot.done{background:var(--navy);color:#fff;border-color:var(--navy)}.q-dot.active{border-color:var(--red);color:var(--red);transform:scale(1.1)}
+.q-text{font-size:19px;font-weight:800;line-height:1.5;margin:14px 0 18px;color:var(--navy)}
 .opts{display:flex;flex-direction:column;gap:10px}
-.opt{display:flex;gap:12px;align-items:center;text-align:left;width:100%;padding:14px 16px;border-radius:14px;border:1.5px solid var(--border);background:var(--card);cursor:pointer;transition:.15s;font-size:14px;color:var(--text)}
-.opt:hover{border-color:var(--accent);background:rgba(16,185,129,.05)}
-.opt.selected{border-color:var(--accent);background:rgba(16,185,129,.10);box-shadow:0 0 0 3px rgba(16,185,129,.12)}
-.opt.correct{border-color:#10B981;background:rgba(16,185,129,.12)}
-.opt.wrong{border-color:#EF4444;background:rgba(239,68,68,.10)}
-.opt-letter{width:32px;height:32px;border-radius:50%;background:var(--border);display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0;font-size:13px}
-.opt.selected .opt-letter{background:var(--accent);color:#fff}
-.explain{margin-top:16px;background:#FFFBEB;border:1px solid #FDE68A;border-radius:14px;padding:14px 16px;font-size:13px;line-height:1.6;color:#92400E}
-[data-theme="dark"] .explain{background:rgba(232,196,124,.10);border-color:rgba(232,196,124,.25);color:#F5D9A0}
-.explain b{color:#92400E}[data-theme="dark"] .explain b{color:#F5D9A0}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;width:100%;padding:14px 16px;border-radius:16px;border:2px solid var(--border);background:#fff;cursor:pointer;transition:.15s;font-size:14px;color:var(--text);font-weight:600}
+.opt:hover{border-color:var(--navy);background:#EEF2F7;transform:translateX(2px)}
+.opt.selected{border-color:var(--navy);background:#E8EDF7;box-shadow:0 0 0 3px rgba(10,42,94,.10)}
+.opt.correct{border-color:#059669;background:#ECFDF5}
+.opt.wrong{border-color:#DC2626;background:#FEF2F2}
+.opt-letter{width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;flex-shrink:0;font-size:13px}
+.opt.selected .opt-letter{background:var(--red)}
+.explain{margin-top:16px;background:#FFFBEB;border:2px solid #FDE68A;border-radius:14px;padding:14px 16px;font-size:13px;line-height:1.6;color:#92400E}
 .quiz-nav{display:flex;justify-content:space-between;gap:10px;margin-top:18px;flex-wrap:wrap}
+.btn-navy{background:var(--navy);color:#fff}.btn-red2{background:var(--red);color:#fff}.btn-ghost2{background:#fff;border:2px solid var(--border);color:var(--navy)}
 
 /* RESULT */
 .result{text-align:center;padding:28px 20px}
-.result-circle{width:140px;height:140px;border-radius:50%;margin:0 auto 16px;background:conic-gradient(#10B981 var(--p,0%),var(--border) 0);display:flex;align-items:center;justify-content:center;position:relative}
-.result-circle::before{content:'';position:absolute;inset:12px;background:var(--card);border-radius:50%}
-.result-circle b{position:relative;font-size:32px;font-family:'Fraunces',serif}
-.result h2{font-family:'Fraunces',serif;font-size:28px}.result p{color:var(--muted);margin:8px 0 16px}
+.result-circle{width:150px;height:150px;border-radius:50%;margin:0 auto 16px;background:conic-gradient(var(--navy) var(--p,0%),#E5E7EB 0);display:flex;align-items:center;justify-content:center;position:relative;border:4px solid #fff;box-shadow:0 10px 24px rgba(10,42,94,.15)}
+.result-circle::before{content:'';position:absolute;inset:14px;background:#fff;border-radius:50%}
+.result-circle b{position:relative;font-size:34px;font-family:'Fraunces',serif;color:var(--navy)}
+.result h2{font-family:'Fraunces',serif;font-size:28px;color:var(--navy)}.result p{color:var(--muted);margin:8px 0 16px}
 .result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:520px;margin:18px auto}
-.result-grid div{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px}.result-grid b{font-size:20px;display:block}.result-grid span{font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+.result-grid div{background:#F6F8FB;border:2px solid var(--border);border-radius:14px;padding:14px}.result-grid b{font-size:20px;display:block;color:var(--navy)}.result-grid span{font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;font-weight:800}
 .review{margin-top:20px;text-align:left}
-.review-item{border:1px solid var(--border);border-radius:14px;padding:14px;margin-bottom:10px;background:var(--card)}
-.review-item.correct{border-left:4px solid #10B981}.review-item.wrong{border-left:4px solid #EF4444}
-.review-item b{font-size:13px}.review-item p{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5}
-
-/* RANK */
+.review-item{border:2px solid var(--border);border-radius:14px;padding:14px;margin-bottom:10px;background:#fff}
+.review-item.correct{border-left:6px solid #059669}.review-item.wrong{border-left:6px solid #DC2626}
+.review-item b{font-size:13px;color:var(--navy)}.review-item p{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5}
 .rank-list{display:flex;flex-direction:column;gap:10px}
-.rank{display:flex;align-items:center;gap:14px;padding:14px;background:var(--card);border:1px solid var(--border);border-radius:14px}
-.rank-num{width:36px;height:36px;border-radius:50%;background:var(--border);display:flex;align-items:center;justify-content:center;font-weight:800}
-.rank:nth-child(1) .rank-num{background:#FEF3C7;color:#92400E}.rank:nth-child(2) .rank-num{background:#E5E7EB}.rank:nth-child(3) .rank-num{background:#FDE68A;color:#92400E}
-.rank b{flex:1}.rank span{font-size:12px;color:var(--muted)}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);z-index:999;display:none;align-items:center;justify-content:center;padding:20px}
+.rank{display:flex;align-items:center;gap:14px;padding:14px;background:#fff;border:2px solid var(--border);border-radius:14px}
+.rank-num{width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900}
+.rank:nth-child(1) .rank-num{background:var(--gold);color:#1A1200}.rank:nth-child(2) .rank-num{background:#CBD5E1;color:var(--navy)}.rank:nth-child(3) .rank-num{background:#F59E0B;color:#fff}
+.modal{position:fixed;inset:0;background:rgba(10,42,94,.55);backdrop-filter:blur(6px);z-index:999;display:none;align-items:center;justify-content:center;padding:20px}
 .modal.show{display:flex}
-.modal-box{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:24px;width:100%;max-width:440px;box-shadow:var(--shadow);animation:fade .25s ease}
-@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
-.field{margin-bottom:12px}.field label{font-size:12px;font-weight:700;color:var(--muted);display:block;margin-bottom:6px}
-.inp{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);outline:none}
-.inp:focus{border-color:var(--accent)}
-@media(max-width:640px){.hero h1{font-size:30px}.q-text{font-size:17px}.result-grid{grid-template-columns:1fr 1fr 1fr}.tabs{overflow-x:auto;max-width:100%}}
+.modal-box{background:#fff;border-radius:22px;padding:24px;width:100%;max-width:440px;box-shadow:0 20px 50px rgba(0,0,0,.25);animation:fade .25s ease;border-top:6px solid var(--red)}
+@keyframes fade{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.field{margin-bottom:12px}.field label{font-size:12px;font-weight:800;color:var(--navy);display:block;margin-bottom:6px}
+.inp{width:100%;padding:12px 14px;border-radius:12px;border:2px solid var(--border);background:#F6F8FB;color:var(--navy);outline:none;font-weight:600}
+.inp:focus{border-color:var(--navy)}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:1000;display:none}
+@media(max-width:640px){.hero h1{font-size:30px}.hero{padding:20px}.q-text{font-size:17px}.topbar-in{height:64px}.school b{font-size:17px}.pill-top{display:none}}
 </style>
 </head>
 <body>
-<div class="nav"><div class="nav-in">
-  <a class="logo" href="#" onclick="showHome()"><div class="logo-ic">B</div><div><b>BelajarKu <span style="color:var(--accent)">.</span></b><small>SMP Kelas 9 • 2026</small></div></a>
-  <div class="nav-right">
-    <button class="icon-btn" onclick="toggleTheme()" title="Ganti Tema"><i class="fa-solid fa-moon" id="themeIcon"></i></button>
+<div class="confetti" id="confetti"></div>
+
+<div class="topbar"><div class="topbar-in">
+  <div class="school">
+    <div class="badge-osis">🎓</div>
+    <div><b>BelajarKu <span>SMP</span></b><small>SMP Negeri • Kelas 9 • 2026</small></div>
+  </div>
+  <div class="top-actions">
+    <span class="pill-top">🔴⚪ Seragam: Putih – Biru Dongker</span>
+    <button class="btn-top" onclick="showHome()">🏠 Beranda</button>
     <div class="avatar" onclick="openModal('nameModal')" id="avatarLetter">A</div>
   </div>
 </div></div>
 
 <div class="wrap">
-  <!-- HOME -->
   <div id="homePage">
     <div class="hero">
-      <div>
-        <span class="badge">✨ 60 Soal • 6 Mapel • Pembahasan Lengkap</span>
-        <h1>Belajar jadi <em>seru,</em><br>nilai jadi bagus.</h1>
-        <p>Latihan soal SMP Kelas 9 sesuai kurikulum. Pilih mapel, jawab soal, langsung lihat nilai + pembahasan. Bisa dipakai untuk persiapan PTS, PAS, dan ujian sekolah.</p>
-        <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap">
-          <button class="btn btn-p" onclick="startRandom()"><i class="fa-solid fa-shuffle"></i> Acak Soal — Mulai Cepat</button>
-          <button class="btn btn-g" onclick="showTab('rank')"><i class="fa-solid fa-trophy"></i> Lihat Peringkat</button>
+      <div class="hero-left">
+        <span class="hero-badge"><i class="fa-solid fa-star"></i> 60 Soal • 6 Mapel • Pembahasan Lengkap • Kurikulum Merdeka</span>
+        <h1>Pakai Seragam,<br>Siap <em>Juara Kelas!</em> 🏆</h1>
+        <p>Halo anak SMP! Belajar soal Kelas 9 jadi seru kayak di sekolah. Pilih mapel, jawab soal, kumpulkan bintang, dan jadi juara kelas. Ada timer, nilai, dan pembahasan lengkap.</p>
+        <div class="hero-btns">
+          <button class="btn btn-white" onclick="startRandom()">🎲 Acak Soal — Main Cepat</button>
+          <button class="btn btn-red" onclick="showTab('rank')">🏆 Lihat Juara Kelas</button>
+          <button class="btn btn-ghost" onclick="showTab('tips')">💡 Tips Belajar</button>
         </div>
       </div>
-      <div class="progress-card">
-        <h4>Progress Belajar Kamu</h4>
-        <div style="display:flex;align-items:baseline;gap:6px;margin-top:6px"><b id="totalScore">0</b><span style="color:var(--muted)">/ 600 poin</span></div>
-        <div class="bar"><i id="progressBar" style="width:0%"></i></div>
-        <p id="progressText">Belum ada soal dikerjakan. Yuk mulai!</p>
-        <div style="display:flex;gap:8px;margin-top:12px"><button class="btn btn-g btn-sm" onclick="resetProgress()">🔄 Reset</button><button class="btn btn-gold btn-sm" onclick="openModal('nameModal')">✏️ Ganti Nama</button></div>
+      <div class="mascot">
+        <div class="emo">🧑‍🎓</div>
+        <b id="mascotName">Halo, Teman!</b>
+        <p id="mascotText">Yuk belajar 10 soal hari ini. Kalau nilai 90+, kamu dapat bintang emas!</p>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:800;color:var(--navy);margin-top:10px"><span id="totalScoreText">0 Poin</span><span id="totalBintang">⭐ 0</span></div>
+        <div class="progress-mini"><i id="progressBar" style="width:0%"></i></div>
+        <p style="font-size:11px;color:var(--muted);margin-top:6px" id="progressText">Belum ada soal dikerjakan.</p>
+        <div style="display:flex;gap:8px;margin-top:12px"><button class="btn btn-ghost2 btn-sm" style="flex:1;justify-content:center" onclick="resetProgress()">🔄 Reset</button><button class="btn btn-navy btn-sm" style="flex:1;justify-content:center" onclick="openModal('nameModal')">✏️ Ganti Nama</button></div>
       </div>
     </div>
 
-    <div class="tabs" id="mainTabs">
+    <div class="tabs">
       <button class="tab active" onclick="showTab('mapel',this)">📚 Semua Mapel</button>
-      <button class="tab" onclick="showTab('rank',this)">🏆 Peringkat</button>
+      <button class="tab" onclick="showTab('rank',this)">🏆 Juara Kelas</button>
       <button class="tab" onclick="showTab('tips',this)">💡 Tips Belajar</button>
     </div>
 
-    <div id="tab-mapel">
-      <div class="grid" id="mapelGrid"></div>
-    </div>
+    <div id="tab-mapel"><div class="grid" id="mapelGrid"></div></div>
 
     <div id="tab-rank" class="hidden">
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px">
-        <h3 style="margin-bottom:4px">🏆 Papan Peringkat Kelas 9</h3>
-        <p style="font-size:13px;color:var(--muted);margin-bottom:16px">Nilai tertinggi dari semua latihan yang pernah kamu kerjakan di HP ini.</p>
+      <div style="background:#fff;border:2px solid var(--border);border-radius:22px;padding:20px">
+        <h3 style="color:var(--navy)">🏆 Papan Juara Kelas 9</h3>
+        <p style="font-size:13px;color:var(--muted);margin:6px 0 16px">Siapa yang paling rajin belajar? Nilai tertinggi dari latihan di HP ini.</p>
         <div class="rank-list" id="rankList"></div>
       </div>
     </div>
 
     <div id="tab-tips" class="hidden">
-      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px">
-        <div style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px"><h3>📐 Matematika</h3><p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px">Hafalkan rumus bilangan berpangkat & akar. Latihan 10 soal tiap hari, jangan langsung lihat pembahasan sebelum mencoba 2x.</p></div>
-        <div style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px"><h3>🔬 IPA</h3><p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px">Fokus ke sistem reproduksi, listrik statis, dan kemagnetan. Gambar diagramnya biar gampang ingat.</p></div>
-        <div style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px"><h3>📖 Bahasa Indonesia</h3><p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px">Banyak baca teks laporan, pidato, dan cerpen. Tandai kalimat utama di tiap paragraf.</p></div>
-        <div style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px"><h3>🌍 IPS & PPKn</h3><p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px">Hubungkan materi dengan berita sehari-hari. Buat peta konsep untuk hafalan.</p></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px">
+        <div style="background:#fff;border:2px solid var(--border);border-radius:20px;padding:20px;border-top:6px solid var(--navy)"><h3>📐 Matematika</h3><p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px">Hafalkan rumus pangkat & akar. Latihan 10 soal tiap hari, jangan langsung intip pembahasan sebelum coba 2x ya!</p></div>
+        <div style="background:#fff;border:2px solid var(--border);border-radius:20px;padding:20px;border-top:6px solid #059669"><h3>🔬 IPA</h3><p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px">Fokus ke listrik statis & kemagnetan. Gambar diagramnya biar gampang ingat.</p></div>
+        <div style="background:#fff;border:2px solid var(--border);border-radius:20px;padding:20px;border-top:6px solid var(--red)"><h3>📖 Bahasa Indonesia</h3><p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px">Banyak baca teks laporan & cerpen. Tandai kalimat utama tiap paragraf.</p></div>
+        <div style="background:#fff;border:2px solid var(--border);border-radius:20px;padding:20px;border-top:6px solid var(--gold)"><h3>🌍 IPS & PPKn</h3><p style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px">Hubungkan materi dengan berita sehari-hari. Buat peta konsep untuk hafalan.</p></div>
       </div>
     </div>
   </div>
 
-  <!-- QUIZ -->
   <div id="quizPage" class="hidden">
     <div class="quiz-head">
-      <div><h2 id="quizTitle">Matematika</h2><p id="quizSub">Soal 1 dari 10 • Mode Belajar</p></div>
-      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <span class="timer" id="timer">⏱ 15:00</span>
-        <button class="btn btn-g btn-sm" onclick="showHome()">✕ Keluar</button>
-      </div>
+      <div><h2 id="quizTitle">Matematika</h2><p id="quizSub">Soal 1 dari 10</p></div>
+      <div style="display:flex;gap:8px;align-items:center"><span class="timer" id="timer">⏱ 15:00</span><button class="btn btn-ghost2 btn-sm" onclick="showHome()">✕ Keluar</button></div>
     </div>
     <div class="q-card">
       <div class="q-top"><span class="q-num" id="qNum">Soal 1 • Matematika</span><div class="q-dots" id="qDots"></div></div>
@@ -191,20 +211,20 @@ button,input,select{font-family:inherit}
       <div class="opts" id="opts"></div>
       <div class="explain hidden" id="explainBox"></div>
       <div class="quiz-nav">
-        <button class="btn btn-g" id="prevBtn" onclick="prevQ()">← Sebelumnya</button>
+        <button class="btn btn-ghost2" id="prevBtn" onclick="prevQ()">← Sebelumnya</button>
         <div style="display:flex;gap:8px">
           <button class="btn btn-gold" id="checkBtn" onclick="checkAnswer()">✓ Cek Jawaban</button>
-          <button class="btn btn-p" id="nextBtn" onclick="nextQ()">Berikutnya →</button>
+          <button class="btn btn-navy" id="nextBtn" onclick="nextQ()">Berikutnya →</button>
         </div>
       </div>
     </div>
-    <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:12px">Mode Belajar: kamu bisa cek jawaban tiap soal. Mode Ujian: jawaban baru muncul di akhir.</p>
+    <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:12px">🎓 Mode Belajar: bisa cek jawaban. Mode Ujian: jawaban baru muncul di akhir, ada timer 15 menit.</p>
   </div>
 
-  <!-- RESULT -->
   <div id="resultPage" class="hidden">
     <div class="q-card result">
       <div class="result-circle" id="resultCircle"><b id="resultScore">0</b></div>
+      <div style="font-size:28px" id="resultEmoji">🏆</div>
       <h2 id="resultTitle">Hebat!</h2>
       <p id="resultDesc"></p>
       <div class="result-grid">
@@ -213,106 +233,103 @@ button,input,select{font-family:inherit}
         <div><b id="resTime">0:00</b><span>Waktu</span></div>
       </div>
       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
-        <button class="btn btn-p" onclick="retryQuiz()">🔄 Ulangi Latihan</button>
-        <button class="btn btn-g" onclick="showHome()">🏠 Kembali ke Mapel</button>
-        <button class="btn btn-gold" onclick="shareResult()">📤 Bagikan Nilai</button>
+        <button class="btn btn-navy" onclick="retryQuiz()">🔄 Ulangi Latihan</button>
+        <button class="btn btn-ghost2" onclick="showHome()">🏠 Kembali</button>
+        <button class="btn btn-red2" onclick="shareResult()">📤 Bagikan Nilai</button>
       </div>
       <div class="review" id="reviewList"></div>
     </div>
   </div>
 </div>
 
-<!-- MODAL NAMA -->
 <div class="modal" id="nameModal"><div class="modal-box">
-  <h3 style="font-family:'Fraunces',serif;font-size:20px">Halo, siapa nama kamu?</h3>
-  <p style="font-size:13px;color:var(--muted);margin:6px 0 16px">Nama ini dipakai untuk peringkat & sertifikat nilai.</p>
+  <div style="text-align:center"><div style="font-size:40px">🧑‍🎓</div><h3 style="font-family:'Fraunces',serif;font-size:22px;color:var(--navy)">Halo, Anak SMP!</h3><p style="font-size:13px;color:var(--muted);margin:6px 0 16px">Kenalan dulu yuk, siapa nama kamu?</p></div>
   <div class="field"><label>Nama Lengkap</label><input class="inp" id="inputName" placeholder="Contoh: Andi Pratama"></div>
   <div class="field"><label>Kelas</label><select class="inp" id="inputClass"><option>9A</option><option>9B</option><option>9C</option><option>9D</option><option>9E</option><option>9F</option></select></div>
-  <button class="btn btn-p" style="width:100%;justify-content:center" onclick="saveName()">Simpan & Mulai Belajar →</button>
+  <button class="btn btn-navy" style="width:100%;justify-content:center;padding:14px" onclick="saveName()">Masuk Kelas →</button>
+  <p style="text-align:center;font-size:11px;color:var(--muted);margin-top:10px">Seragam: Putih — Biru Dongker — Dasi Merah</p>
 </div></div>
 
 <script>
 const DATA = {
-  "Matematika": {color:"#2563EB", icon:"fa-solid fa-square-root-variable", desc:"Bilangan berpangkat, bentuk akar, persamaan kuadrat, dan bangun ruang.", qs:[
+  "Matematika": {color:"#2563EB", icon:"fa-solid fa-square-root-variable", desc:"Bilangan berpangkat, bentuk akar, persamaan kuadrat, bangun ruang.", qs:[
     {q:"Hasil dari 3<sup>4</sup> adalah ...", opts:["12","27","81","243"], a:2, ex:"3⁴ = 3×3×3×3 = 81."},
     {q:"Bentuk sederhana dari √75 adalah ...", opts:["3√5","5√3","5√5","25√3"], a:1, ex:"√75 = √(25×3) = 5√3."},
-    {q:"Jika x² - 5x + 6 = 0, maka nilai x adalah ...", opts:["2 dan 3","1 dan 6","-2 dan -3","2 dan -3"], a:0, ex:"x²-5x+6 = (x-2)(x-3)=0, jadi x=2 atau x=3."},
-    {q:"Gradien garis y = -2x + 5 adalah ...", opts:["2","-2","5","-5"], a:1, ex:"Bentuk y = mx + c, m adalah gradien. Jadi m = -2."},
-    {q:"Volume tabung dengan r=7 cm dan t=10 cm (π=22/7) adalah ...", opts:["1540 cm³","154 cm³","440 cm³","2200 cm³"], a:0, ex:"V = πr²t = 22/7 × 49 × 10 = 1540 cm³."},
-    {q:"Hasil dari 2⁻³ adalah ...", opts:["-8","1/8","8","-1/8"], a:1, ex:"2⁻³ = 1 / 2³ = 1/8."},
+    {q:"Jika x² - 5x + 6 = 0, maka nilai x adalah ...", opts:["2 dan 3","1 dan 6","-2 dan -3","2 dan -3"], a:0, ex:"(x-2)(x-3)=0, jadi x=2 atau x=3."},
+    {q:"Gradien garis y = -2x + 5 adalah ...", opts:["2","-2","5","-5"], a:1, ex:"y = mx + c, m = -2."},
+    {q:"Volume tabung r=7 cm, t=10 cm (π=22/7) adalah ...", opts:["1540 cm³","154 cm³","440 cm³","2200 cm³"], a:0, ex:"V = πr²t = 22/7 × 49 × 10 = 1540 cm³."},
+    {q:"Hasil dari 2⁻³ adalah ...", opts:["-8","1/8","8","-1/8"], a:1, ex:"2⁻³ = 1/2³ = 1/8."},
     {q:"Himpunan penyelesaian dari 2x + 3 > 9 adalah ...", opts:["x > 3","x > 6","x < 3","x < 6"], a:0, ex:"2x > 6 → x > 3."},
-    {q:"Luas permukaan kubus dengan rusuk 5 cm adalah ...", opts:["125 cm²","150 cm²","100 cm²","75 cm²"], a:1, ex:"L = 6×s² = 6×25 = 150 cm²."},
-    {q:"Persamaan garis yang melalui (0,2) dan bergradien 3 adalah ...", opts:["y = 3x + 2","y = 3x - 2","y = 2x + 3","y = -3x + 2"], a:0, ex:"y = mx + c → y = 3x + 2."},
+    {q:"Luas permukaan kubus rusuk 5 cm adalah ...", opts:["125 cm²","150 cm²","100 cm²","75 cm²"], a:1, ex:"L = 6×s² = 6×25 = 150 cm²."},
+    {q:"Persamaan garis melalui (0,2) dan bergradien 3 adalah ...", opts:["y = 3x + 2","y = 3x - 2","y = 2x + 3","y = -3x + 2"], a:0, ex:"y = mx + c → y = 3x + 2."},
     {q:"Jika f(x) = 2x - 1, maka f(4) = ...", opts:["6","7","8","9"], a:1, ex:"f(4) = 2×4 -1 = 7."},
   ]},
-  "IPA": {color:"#10B981", icon:"fa-solid fa-flask", desc:"Listrik statis, kemagnetan, sistem reproduksi, dan bioteknologi.", qs:[
-    {q:"Alat yang digunakan untuk mengukur arus listrik adalah ...", opts:["Voltmeter","Amperemeter","Ohmmeter","Termometer"], a:1, ex:"Amperemeter untuk arus, voltmeter untuk tegangan."},
-    {q:"Benda yang dapat ditarik magnet dengan kuat disebut ...", opts:["Diamagnetik","Paramagnetik","Feromagnetik","Non-magnetik"], a:2, ex:"Feromagnetik: besi, nikel, kobalt."},
-    {q:"Bagian sel yang berfungsi sebagai pengatur seluruh kegiatan sel adalah ...", opts:["Mitokondria","Nukleus","Ribosom","Vakuola"], a:1, ex:"Nukleus (inti sel) adalah pusat pengatur sel."},
-    {q:"Contoh bioteknologi konvensional adalah ...", opts:["Bayi tabung","Kloning","Pembuatan tempe","Terapi gen"], a:2, ex:"Tempe dibuat dengan fermentasi jamur Rhizopus — bioteknologi konvensional."},
-    {q:"Muatan listrik yang sejenis jika didekatkan akan ...", opts:["Tarik-menarik","Tolak-menolak","Netral","Meleleh"], a:1, ex:"Sejenis tolak-menolak, berlawanan tarik-menarik."},
-    {q:"Satelit yang berfungsi untuk komunikasi adalah ...", opts:["Satelit cuaca","Satelit Palapa","Satelit militer","Satelit navigasi"], a:1, ex:"Satelit Palapa adalah satelit komunikasi Indonesia."},
-    {q:"Hewan yang berkembang biak dengan cara bertelur disebut ...", opts:["Vivipar","Ovipar","Ovovivipar","Mamalia"], a:1, ex:"Ovipar = bertelur, vivipar = melahirkan."},
-    {q:"Energi yang tersimpan pada benda karena kedudukannya disebut energi ...", opts:["Kinetik","Potensial","Kalor","Listrik"], a:1, ex:"Energi potensial = energi karena posisi / kedudukan."},
-    {q:"Kutub magnet yang sama jika didekatkan akan ...", opts:["Menarik","Menolak","Netral","Menyatu"], a:1, ex:"Kutub senama tolak-menolak."},
-    {q:"Proses tumbuhan membuat makanan dengan bantuan cahaya matahari disebut ...", opts:["Respirasi","Fotosintesis","Fermentasi","Transpirasi"], a:1, ex:"Fotosintesis: CO₂ + H₂O + cahaya → glukosa + O₂."},
+  "IPA": {color:"#059669", icon:"fa-solid fa-flask", desc:"Listrik statis, kemagnetan, sistem reproduksi, bioteknologi.", qs:[
+    {q:"Alat untuk mengukur arus listrik adalah ...", opts:["Voltmeter","Amperemeter","Ohmmeter","Termometer"], a:1, ex:"Amperemeter untuk arus."},
+    {q:"Benda yang ditarik magnet dengan kuat disebut ...", opts:["Diamagnetik","Paramagnetik","Feromagnetik","Non-magnetik"], a:2, ex:"Feromagnetik: besi, nikel, kobalt."},
+    {q:"Bagian sel sebagai pengatur kegiatan sel adalah ...", opts:["Mitokondria","Nukleus","Ribosom","Vakuola"], a:1, ex:"Nukleus = pusat pengatur sel."},
+    {q:"Contoh bioteknologi konvensional adalah ...", opts:["Bayi tabung","Kloning","Pembuatan tempe","Terapi gen"], a:2, ex:"Tempe = fermentasi jamur Rhizopus."},
+    {q:"Muatan sejenis jika didekatkan akan ...", opts:["Tarik-menarik","Tolak-menolak","Netral","Meleleh"], a:1, ex:"Sejenis tolak-menolak."},
+    {q:"Satelit komunikasi Indonesia adalah ...", opts:["Satelit cuaca","Satelit Palapa","Satelit militer","Satelit navigasi"], a:1, ex:"Satelit Palapa."},
+    {q:"Hewan berkembang biak dengan bertelur disebut ...", opts:["Vivipar","Ovipar","Ovovivipar","Mamalia"], a:1, ex:"Ovipar = bertelur."},
+    {q:"Energi karena kedudukan disebut energi ...", opts:["Kinetik","Potensial","Kalor","Listrik"], a:1, ex:"Energi potensial."},
+    {q:"Kutub magnet yang sama jika didekatkan akan ...", opts:["Menarik","Menolak","Netral","Menyatu"], a:1, ex:"Senama tolak-menolak."},
+    {q:"Proses tumbuhan membuat makanan dengan cahaya disebut ...", opts:["Respirasi","Fotosintesis","Fermentasi","Transpirasi"], a:1, ex:"Fotosintesis."},
   ]},
-  "IPS": {color:"#EA580C", icon:"fa-solid fa-earth-asia", desc:"Interaksi sosial, ekonomi, geografi, dan sejarah Indonesia.", qs:[
-    {q:"Benua terbesar di dunia adalah ...", opts:["Afrika","Amerika","Asia","Eropa"], a:2, ex:"Asia adalah benua terbesar, luasnya ± 44 juta km²."},
-    {q:"Kegiatan ekonomi yang menghasilkan barang disebut ...", opts:["Distribusi","Konsumsi","Produksi","Investasi"], a:2, ex:"Produksi = menghasilkan barang/jasa."},
-    {q:"Negara ASEAN yang tidak memiliki laut adalah ...", opts:["Laos","Kamboja","Vietnam","Filipina"], a:0, ex:"Laos adalah satu-satunya negara ASEAN tanpa laut."},
-    {q:"Mata uang negara Jepang adalah ...", opts:["Won","Yuan","Yen","Ringgit"], a:2, ex:"Yen = Jepang, Won = Korea, Yuan = China."},
-    {q:"Interaksi sosial yang mengarah pada perpecahan disebut ...", opts:["Asosiatif","Disosiatif","Akulturasi","Asimilasi"], a:1, ex:"Disosiatif: persaingan, konflik, kontravensi."},
+  "IPS": {color:"#EA580C", icon:"fa-solid fa-earth-asia", desc:"Interaksi sosial, ekonomi, geografi, sejarah Indonesia.", qs:[
+    {q:"Benua terbesar di dunia adalah ...", opts:["Afrika","Amerika","Asia","Eropa"], a:2, ex:"Asia ± 44 juta km²."},
+    {q:"Kegiatan ekonomi yang menghasilkan barang disebut ...", opts:["Distribusi","Konsumsi","Produksi","Investasi"], a:2, ex:"Produksi."},
+    {q:"Negara ASEAN yang tidak memiliki laut adalah ...", opts:["Laos","Kamboja","Vietnam","Filipina"], a:0, ex:"Laos."},
+    {q:"Mata uang Jepang adalah ...", opts:["Won","Yuan","Yen","Ringgit"], a:2, ex:"Yen = Jepang."},
+    {q:"Interaksi sosial yang mengarah pada perpecahan disebut ...", opts:["Asosiatif","Disosiatif","Akulturasi","Asimilasi"], a:1, ex:"Disosiatif: konflik, persaingan."},
     {q:"Sungai terpanjang di dunia adalah ...", opts:["Sungai Nil","Sungai Amazon","Sungai Yangtze","Sungai Mississippi"], a:0, ex:"Sungai Nil ± 6.650 km."},
     {q:"Contoh kebutuhan primer adalah ...", opts:["Mobil","Makanan","Handphone","Perhiasan"], a:1, ex:"Primer: makanan, pakaian, tempat tinggal."},
-    {q:"Perdagangan antar negara disebut ...", opts:["Perdagangan dalam negeri","Ekspor-impor","Perdagangan internasional","Barter"], a:2, ex:"Perdagangan internasional = antar negara."},
-    {q:"Ibu kota provinsi Jawa Timur adalah ...", opts:["Semarang","Surabaya","Bandung","Medan"], a:1, ex:"Surabaya adalah ibu kota Jawa Timur."},
-    {q:"Tujuan utama koperasi adalah ...", opts:["Keuntungan pribadi","Kesejahteraan anggota","Monopoli","Spekulasi"], a:1, ex:"Koperasi bertujuan mensejahterakan anggota."},
+    {q:"Perdagangan antar negara disebut ...", opts:["Perdagangan dalam negeri","Ekspor-impor","Perdagangan internasional","Barter"], a:2, ex:"Perdagangan internasional."},
+    {q:"Ibu kota Jawa Timur adalah ...", opts:["Semarang","Surabaya","Bandung","Medan"], a:1, ex:"Surabaya."},
+    {q:"Tujuan utama koperasi adalah ...", opts:["Keuntungan pribadi","Kesejahteraan anggota","Monopoli","Spekulasi"], a:1, ex:"Kesejahteraan anggota."},
   ]},
   "Bahasa Indonesia": {color:"#7C3AED", icon:"fa-solid fa-book-open", desc:"Teks laporan, pidato, cerpen, dan unsur kebahasaan.", qs:[
-    {q:"Teks yang berisi laporan hasil pengamatan disebut ...", opts:["Teks eksposisi","Teks laporan hasil observasi","Teks narasi","Teks deskripsi"], a:1, ex:"Teks LHO melaporkan hasil pengamatan secara faktual."},
-    {q:"Kalimat utama pada paragraf deduktif terletak di ...", opts:["Akhir paragraf","Awal paragraf","Tengah paragraf","Di luar paragraf"], a:1, ex:"Deduktif: utama di awal, penjelas setelahnya."},
-    {q:"Sinonim kata 'bahagia' adalah ...", opts:["Sedih","Gembira","Marah","Takut"], a:1, ex:"Bahagia = gembira, senang."},
-    {q:"Pidato yang bertujuan mengajak pendengar disebut pidato ...", opts:["Informatif","Persuasif","Rekreatif","Naratif"], a:1, ex:"Persuasif = mengajak / membujuk."},
-    {q:"Unsur intrinsik cerpen yang berupa latar tempat, waktu, dan suasana adalah ...", opts:["Tema","Alur","Latar","Amanat"], a:2, ex:"Latar = setting cerita."},
+    {q:"Teks yang berisi laporan hasil pengamatan disebut ...", opts:["Teks eksposisi","Teks laporan hasil observasi","Teks narasi","Teks deskripsi"], a:1, ex:"Teks LHO."},
+    {q:"Kalimat utama pada paragraf deduktif terletak di ...", opts:["Akhir paragraf","Awal paragraf","Tengah paragraf","Di luar paragraf"], a:1, ex:"Deduktif: awal."},
+    {q:"Sinonim kata 'bahagia' adalah ...", opts:["Sedih","Gembira","Marah","Takut"], a:1, ex:"Bahagia = gembira."},
+    {q:"Pidato yang bertujuan mengajak disebut pidato ...", opts:["Informatif","Persuasif","Rekreatif","Naratif"], a:1, ex:"Persuasif."},
+    {q:"Unsur intrinsik cerpen berupa latar tempat, waktu, suasana adalah ...", opts:["Tema","Alur","Latar","Amanat"], a:2, ex:"Latar = setting."},
     {q:"Antonim kata 'rajin' adalah ...", opts:["Tekun","Malas","Pintar","Cepat"], a:1, ex:"Rajin >< Malas."},
-    {q:"Kata 'di mana' yang benar penulisannya adalah ...", opts:["Dimana","Di mana","Di-mana","DImana"], a:1, ex:"Kata depan 'di' dipisah jika menunjukkan tempat."},
-    {q:"Kalimat yang mengandung ajakan ditandai dengan kata ...", opts:["Jangan","Marilah","Apakah","Janganlah"], a:1, ex:"Marilah / ayo adalah kata ajakan."},
-    {q:"Struktur teks cerpen yang berisi puncak masalah disebut ...", opts:["Orientasi","Komplikasi","Resolusi","Koda"], a:1, ex:"Komplikasi = puncak konflik."},
-    {q:"Makna kata 'hemat' dalam kalimat 'Ia hemat dalam menggunakan uang' adalah ...", opts:["Boros","Irit","Pelit","Kikir"], a:1, ex:"Hemat = irit, tidak boros."},
+    {q:"Penulisan 'di mana' yang benar adalah ...", opts:["Dimana","Di mana","Di-mana","DImana"], a:1, ex:"'di' tempat dipisah."},
+    {q:"Kalimat ajakan ditandai kata ...", opts:["Jangan","Marilah","Apakah","Janganlah"], a:1, ex:"Marilah / ayo."},
+    {q:"Struktur cerpen yang berisi puncak masalah disebut ...", opts:["Orientasi","Komplikasi","Resolusi","Koda"], a:1, ex:"Komplikasi."},
+    {q:"Makna kata 'hemat' adalah ...", opts:["Boros","Irit","Pelit","Kikir"], a:1, ex:"Hemat = irit."},
   ]},
   "Bahasa Inggris": {color:"#DB2777", icon:"fa-solid fa-language", desc:"Grammar, vocabulary, dan reading untuk kelas 9.", qs:[
-    {q:"She ___ to school every day.", opts:["go","goes","going","gone"], a:1, ex:"She (orang ketiga tunggal) + goes."},
+    {q:"She ___ to school every day.", opts:["go","goes","going","gone"], a:1, ex:"She + goes."},
     {q:"What is the opposite of 'hot'?", opts:["Warm","Cold","Big","Fast"], a:1, ex:"Hot >< Cold."},
-    {q:"They ___ football yesterday.", opts:["play","plays","played","playing"], a:2, ex:"Yesterday = past tense → played."},
+    {q:"They ___ football yesterday.", opts:["play","plays","played","playing"], a:2, ex:"Yesterday = played."},
     {q:"'Library' in Indonesian is ...", opts:["Toko","Perpustakaan","Sekolah","Pasar"], a:1, ex:"Library = perpustakaan."},
-    {q:"I have ___ apple.", opts:["a","an","the","-"], a:1, ex:"An + kata benda diawali huruf vokal."},
-    {q:"Which one is a fruit?", opts:["Carrot","Banana","Potato","Cabbage"], a:1, ex:"Banana adalah buah."},
-    {q:"He is ___ than his brother.", opts:["tall","taller","tallest","more tall"], a:1, ex:"Comparative: taller than."},
-    {q:"'I am happy' — the word 'happy' is ...", opts:["Noun","Verb","Adjective","Adverb"], a:2, ex:"Happy adalah kata sifat (adjective)."},
-    {q:"What time is it? It is 7 o'clock. It is time to ...", opts:["Sleep","Go to school","Eat lunch","Play"], a:1, ex:"Jam 7 pagi = berangkat sekolah."},
-    {q:"My mother ___ cooking in the kitchen now.", opts:["is","are","was","were"], a:0, ex:"Now = present continuous, mother = is."},
+    {q:"I have ___ apple.", opts:["a","an","the","-"], a:1, ex:"An + vokal."},
+    {q:"Which one is a fruit?", opts:["Carrot","Banana","Potato","Cabbage"], a:1, ex:"Banana."},
+    {q:"He is ___ than his brother.", opts:["tall","taller","tallest","more tall"], a:1, ex:"Taller than."},
+    {q:"'I am happy' — 'happy' is ...", opts:["Noun","Verb","Adjective","Adverb"], a:2, ex:"Adjective."},
+    {q:"It is 7 o'clock. It is time to ...", opts:["Sleep","Go to school","Eat lunch","Play"], a:1, ex:"Jam 7 = berangkat sekolah."},
+    {q:"My mother ___ cooking now.", opts:["is","are","was","were"], a:0, ex:"Mother = is."},
   ]},
-  "PPKn": {color:"#059669", icon:"fa-solid fa-landmark", desc:"Pancasila, UUD 1945, dan kewarganegaraan.", qs:[
+  "PPKn": {color:"#0A2A5E", icon:"fa-solid fa-landmark", desc:"Pancasila, UUD 1945, dan kewarganegaraan.", qs:[
     {q:"Sila pertama Pancasila adalah ...", opts:["Kemanusiaan yang adil dan beradab","Ketuhanan Yang Maha Esa","Persatuan Indonesia","Keadilan sosial"], a:1, ex:"Sila 1: Ketuhanan Yang Maha Esa."},
-    {q:"Lambang negara Indonesia adalah ...", opts:["Garuda Pancasila","Komodo","Banteng","Padi kapas"], a:0, ex:"Garuda Pancasila adalah lambang negara."},
-    {q:"UUD 1945 disahkan pada tanggal ...", opts:["17 Agustus 1945","18 Agustus 1945","20 Mei 1908","1 Juni 1945"], a:1, ex:"UUD 1945 disahkan 18 Agustus 1945."},
-    {q:"Contoh pengamalan sila ke-2 adalah ...", opts:["Beribadah","Menolong korban bencana","Musyawarah","Gotong royong"], a:1, ex:"Menolong sesama = kemanusiaan."},
-    {q:"Lembaga yang membuat undang-undang adalah ...", opts:["Presiden","DPR","MA","MK"], a:1, ex:"DPR bersama Presiden membuat UU."},
-    {q:"Sikap yang sesuai dengan persatuan adalah ...", opts:["Tawuran","Menghargai perbedaan","Egois","Rasis"], a:1, ex:"Persatuan = menghargai perbedaan."},
-    {q:"Hak anak di sekolah adalah ...", opts:["Membolos","Mendapatkan pendidikan","Menghukum guru","Merusak fasilitas"], a:1, ex:"Hak anak: mendapat pendidikan yang layak."},
-    {q:"Contoh kewajiban warga negara adalah ...", opts:["Membayar pajak","Mendapat bantuan","Memilih ketua kelas","Liburan"], a:0, ex:"Membayar pajak adalah kewajiban."},
-    {q:"Bhinneka Tunggal Ika artinya ...", opts:["Bersatu kita teguh","Berbeda-beda tetapi tetap satu","Maju terus pantang mundur","Sekali merdeka tetap merdeka"], a:1, ex:"Bhinneka Tunggal Ika = berbeda-beda tetapi tetap satu."},
-    {q:"Pemilu di Indonesia dilaksanakan setiap ...", opts:["2 tahun","4 tahun","5 tahun","10 tahun"], a:2, ex:"Pemilu dilaksanakan 5 tahun sekali."},
+    {q:"Lambang negara Indonesia adalah ...", opts:["Garuda Pancasila","Komodo","Banteng","Padi kapas"], a:0, ex:"Garuda Pancasila."},
+    {q:"UUD 1945 disahkan pada tanggal ...", opts:["17 Agustus 1945","18 Agustus 1945","20 Mei 1908","1 Juni 1945"], a:1, ex:"18 Agustus 1945."},
+    {q:"Contoh pengamalan sila ke-2 adalah ...", opts:["Beribadah","Menolong korban bencana","Musyawarah","Gotong royong"], a:1, ex:"Menolong sesama."},
+    {q:"Lembaga yang membuat undang-undang adalah ...", opts:["Presiden","DPR","MA","MK"], a:1, ex:"DPR."},
+    {q:"Sikap yang sesuai dengan persatuan adalah ...", opts:["Tawuran","Menghargai perbedaan","Egois","Rasis"], a:1, ex:"Menghargai perbedaan."},
+    {q:"Hak anak di sekolah adalah ...", opts:["Membolos","Mendapatkan pendidikan","Menghukum guru","Merusak fasilitas"], a:1, ex:"Mendapat pendidikan."},
+    {q:"Contoh kewajiban warga negara adalah ...", opts:["Membayar pajak","Mendapat bantuan","Memilih ketua kelas","Liburan"], a:0, ex:"Membayar pajak."},
+    {q:"Bhinneka Tunggal Ika artinya ...", opts:["Bersatu kita teguh","Berbeda-beda tetapi tetap satu","Maju terus pantang mundur","Sekali merdeka tetap merdeka"], a:1, ex:"Berbeda-beda tetapi tetap satu."},
+    {q:"Pemilu dilaksanakan setiap ...", opts:["2 tahun","4 tahun","5 tahun","10 tahun"], a:2, ex:"5 tahun sekali."},
   ]},
 };
 let user = JSON.parse(localStorage.getItem('belajarku_user')||'null') || {name:'', kelas:'9A'};
 let progress = JSON.parse(localStorage.getItem('belajarku_progress')||'{}');
 let scores = JSON.parse(localStorage.getItem('belajarku_scores')||'[]');
 let currentMapel=null, currentQs=[], currentIdx=0, answers=[], checked=false, mode='belajar', startTime=0, timerInt=null, timeLeft=900;
-
 function save(){ localStorage.setItem('belajarku_user', JSON.stringify(user)); localStorage.setItem('belajarku_progress', JSON.stringify(progress)); localStorage.setItem('belajarku_scores', JSON.stringify(scores)); updateHome(); }
-function toggleTheme(){ const h=document.documentElement; const isDark=h.getAttribute('data-theme')==='dark'; h.setAttribute('data-theme', isDark?'light':'dark'); document.getElementById('themeIcon').className = isDark ? 'fa-solid fa-moon' : 'fa-solid fa-sun'; }
 function openModal(id){ document.getElementById(id).classList.add('show'); }
 function closeModal(id){ document.getElementById(id).classList.remove('show'); }
 document.getElementById('nameModal').addEventListener('click', e=>{ if(e.target.id==='nameModal') closeModal('nameModal'); });
@@ -320,33 +337,32 @@ function saveName(){ const n=document.getElementById('inputName').value.trim(); 
 function resetProgress(){ if(!confirm('Reset semua nilai?')) return; progress={}; scores=[]; save(); }
 function updateHome(){
   document.getElementById('avatarLetter').textContent = (user.name||'A')[0].toUpperCase();
-  let total=0, done=0; Object.values(progress).forEach(v=>{ total+=v.score; done++; });
-  document.getElementById('totalScore').textContent = total;
+  document.getElementById('mascotName').textContent = user.name ? `Halo, ${user.name}! 👋` : 'Halo, Teman! 👋';
+  let total=0, done=0, bintang=0; Object.values(progress).forEach(v=>{ total+=v.score; done++; if(v.score>=90) bintang+=3; else if(v.score>=70) bintang+=2; else if(v.score>=50) bintang+=1; });
+  document.getElementById('totalScoreText').textContent = total+' Poin';
+  document.getElementById('totalBintang').textContent = '⭐ '+bintang;
   document.getElementById('progressBar').style.width = Math.min(100, total/6)+'%';
-  document.getElementById('progressText').textContent = done===0 ? 'Belum ada soal dikerjakan. Yuk mulai!' : `${done} mapel sudah dikerjakan • Total ${total} poin`;
-  // Mapel grid
+  document.getElementById('progressText').textContent = done===0 ? 'Belum ada soal dikerjakan.' : `${done} mapel sudah dikerjakan • ${bintang} bintang`;
+  document.getElementById('mascotText').textContent = done===0 ? 'Yuk belajar 10 soal hari ini. Kalau nilai 90+, kamu dapat bintang emas!' : `Kamu sudah kumpulkan ${bintang} bintang! Terus semangat ya!`;
   const grid=document.getElementById('mapelGrid'); grid.innerHTML='';
-  Object.entries(DATA).forEach(([name, d])=>{
+  Object.entries(DATA).forEach(([name,d])=>{
     const sc = progress[name]?.score ?? null;
     const el=document.createElement('div'); el.className='mapel'; el.style.setProperty('--c', d.color);
-    el.innerHTML=`<div class="mapel-top"><div class="mapel-ic"><i class="${d.icon}"></i></div><span class="tag">Kelas 9</span></div>
+    el.innerHTML=`<div class="mapel-top"><div class="mapel-ic"><i class="${d.icon}"></i></div><span class="kelas">Kelas 9 • SMP</span></div>
       <h3>${name}</h3><p>${d.desc}</p>
-      <div class="mapel-meta"><span>📝 10 Soal</span><span>⏱ 15 Menit</span><span>⭐ ${sc!==null?sc+' poin':'Belum'}</span></div>
-      <div class="mapel-foot"><div class="score">${sc!==null? 'Nilai Terakhir: '+Math.round(sc/10)+' / 100' : 'Belum dikerjakan'}<br><small>${sc!==null && sc>=80?'🎉 Hebat!':sc!==null?'💪 Terus semangat!':'Mulai belajar yuk!'}</small></div>
-      <button class="btn btn-p btn-sm">Mulai →</button></div>`;
+      <div class="mapel-meta"><span>📝 10 Soal</span><span>⏱ 15 Menit</span><span>${sc!==null?'⭐ '+Math.round(sc/10)+'/100':'🎯 Belum'}</span></div>
+      <div class="mapel-foot"><div class="score">${sc!==null? 'Nilai: '+Math.round(sc/10)+' / 100' : 'Belum dikerjakan'}<small>${sc!==null && sc>=90?'🏆 Juara Kelas!':sc!==null?'💪 Terus semangat!':'Mulai belajar yuk!'}</small></div>
+      <button class="btn-mapel">Mulai →</button></div>`;
     el.onclick=()=>{ openModalChoice(name); };
     grid.appendChild(el);
   });
-  // Rank
   const rank=document.getElementById('rankList'); rank.innerHTML='';
   if(!scores.length) rank.innerHTML='<p style="text-align:center;color:var(--muted);padding:20px">Belum ada nilai. Kerjakan soal dulu ya!</p>';
-  else {
-    [...scores].sort((a,b)=>b.score-a.score).slice(0,5).forEach((s,i)=>{
-      const div=document.createElement('div'); div.className='rank';
-      div.innerHTML=`<div class="rank-num">${i+1}</div><b>${s.name} <span style="display:block;font-size:12px;color:var(--muted);font-weight:500">${s.mapel} • ${s.kelas} • ${s.date}</span></b><span style="font-weight:800;color:var(--accent);font-size:16px">${Math.round(s.score/10)}/100</span>`;
-      rank.appendChild(div);
-    });
-  }
+  else [...scores].sort((a,b)=>b.score-a.score).slice(0,5).forEach((s,i)=>{
+    const div=document.createElement('div'); div.className='rank';
+    div.innerHTML=`<div class="rank-num">${i+1}</div><b>${s.name} <span style="display:block;font-size:12px;color:var(--muted);font-weight:500">${s.mapel} • ${s.kelas} • ${s.date}</span></b><span style="font-weight:900;color:var(--navy);font-size:16px">${Math.round(s.score/10)}/100</span>`;
+    rank.appendChild(div);
+  });
 }
 function openModalChoice(mapel){
   currentMapel=mapel;
@@ -354,9 +370,7 @@ function openModalChoice(mapel){
   const m = confirm(`Mau mode apa untuk ${mapel}?\n\nOK = Mode Belajar (bisa cek jawaban)\nCancel = Mode Ujian (jawaban di akhir, ada timer)`);
   startQuiz(mapel, m ? 'belajar' : 'ujian');
 }
-function startRandom(){
-  const keys=Object.keys(DATA); const random=keys[Math.floor(Math.random()*keys.length)]; startQuiz(random,'belajar');
-}
+function startRandom(){ const keys=Object.keys(DATA); startQuiz(keys[Math.floor(Math.random()*keys.length)],'belajar'); }
 function showTab(tab, btn){
   document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active')); if(btn) btn.classList.add('active');
   document.getElementById('tab-mapel').classList.toggle('hidden', tab!=='mapel');
@@ -364,24 +378,17 @@ function showTab(tab, btn){
   document.getElementById('tab-tips').classList.toggle('hidden', tab!=='tips');
 }
 function showHome(){ document.getElementById('homePage').classList.remove('hidden'); document.getElementById('quizPage').classList.add('hidden'); document.getElementById('resultPage').classList.add('hidden'); clearInterval(timerInt); updateHome(); window.scrollTo({top:0,behavior:'smooth'}); }
-
 function startQuiz(mapel, m){
-  currentMapel=mapel; mode=m; currentQs=[...DATA[mapel].qs]; currentIdx=0; answers=Array(10).fill(null); checked=false;
-  timeLeft=900; startTime=Date.now(); clearInterval(timerInt);
+  currentMapel=mapel; mode=m; currentQs=[...DATA[mapel].qs]; currentIdx=0; answers=Array(10).fill(null); checked=false; timeLeft=900; startTime=Date.now(); clearInterval(timerInt);
   document.getElementById('homePage').classList.add('hidden'); document.getElementById('resultPage').classList.add('hidden'); document.getElementById('quizPage').classList.remove('hidden');
   document.getElementById('quizTitle').textContent = mapel + (mode==='ujian' ? ' • Mode Ujian' : ' • Mode Belajar');
-  document.getElementById('quizSub').textContent = `Soal 1 dari 10 • ${mode==='ujian' ? 'Jawaban di akhir' : 'Bisa cek jawaban'}`;
   document.getElementById('checkBtn').style.display = mode==='ujian' ? 'none' : 'inline-flex';
-  timerInt=setInterval(()=>{
-    timeLeft--; if(timeLeft<=0){ clearInterval(timerInt); finishQuiz(); return; }
-    const mm=String(Math.floor(timeLeft/60)).padStart(2,'0'); const ss=String(timeLeft%60).padStart(2,'0');
-    document.getElementById('timer').textContent=`⏱ ${mm}:${ss}`;
-  },1000);
+  timerInt=setInterval(()=>{ timeLeft--; if(timeLeft<=0){ clearInterval(timerInt); finishQuiz(); return; } const mm=String(Math.floor(timeLeft/60)).padStart(2,'0'); const ss=String(timeLeft%60).padStart(2,'0'); document.getElementById('timer').textContent=`⏱ ${mm}:${ss}`; },1000);
   renderQ(); window.scrollTo({top:0,behavior:'smooth'});
 }
 function renderQ(){
   const q=currentQs[currentIdx];
-  document.getElementById('qNum').textContent=`Soal ${currentIdx+1} • ${currentMapel}`;
+  document.getElementById('qNum').textContent=`Soal ${currentIdx+1} • ${currentMapel} • Seragam SMP`;
   document.getElementById('quizSub').textContent=`Soal ${currentIdx+1} dari 10 • ${mode==='ujian' ? 'Mode Ujian' : 'Mode Belajar'}`;
   document.getElementById('qText').innerHTML=q.q;
   const dots=document.getElementById('qDots'); dots.innerHTML='';
@@ -389,32 +396,24 @@ function renderQ(){
   const optsEl=document.getElementById('opts'); optsEl.innerHTML='';
   q.opts.forEach((opt,i)=>{
     const b=document.createElement('button'); b.className='opt'+(answers[currentIdx]===i?' selected':'');
-    if(checked){
-      if(i===q.a) b.classList.add('correct');
-      else if(i===answers[currentIdx]) b.classList.add('wrong');
-    }
+    if(checked){ if(i===q.a) b.classList.add('correct'); else if(i===answers[currentIdx]) b.classList.add('wrong'); }
     b.innerHTML=`<span class="opt-letter">${'ABCD'[i]}</span><span>${opt}</span>${checked && i===q.a ? '<span style="margin-left:auto">✅</span>' : ''}`;
     b.onclick=()=>{ if(checked) return; answers[currentIdx]=i; renderQ(); };
     optsEl.appendChild(b);
   });
   const ex=document.getElementById('explainBox');
-  if(checked && mode==='belajar'){ ex.classList.remove('hidden'); ex.innerHTML=`<b>💡 Pembahasan:</b> ${q.ex}`; }
-  else { ex.classList.add('hidden'); }
+  if(checked && mode==='belajar'){ ex.classList.remove('hidden'); ex.innerHTML=`<b>💡 Pembahasan:</b> ${q.ex}`; } else ex.classList.add('hidden');
   document.getElementById('prevBtn').disabled = currentIdx===0;
   document.getElementById('nextBtn').textContent = currentIdx===9 ? 'Selesai & Lihat Nilai →' : 'Berikutnya →';
 }
-function checkAnswer(){
-  if(answers[currentIdx]===null){ alert('Pilih jawaban dulu ya!'); return; }
-  checked=true; renderQ();
-  // Tandai dot salah/benar
-  const isCorrect = answers[currentIdx]===currentQs[currentIdx].a;
-  if(!isCorrect){ /* biar anak belajar */ }
-}
+function checkAnswer(){ if(answers[currentIdx]===null){ alert('Pilih jawaban dulu ya!'); return; } checked=true; renderQ(); }
 function prevQ(){ if(currentIdx>0){ currentIdx--; checked=false; renderQ(); } }
-function nextQ(){
-  if(answers[currentIdx]===null){ alert('Pilih jawaban dulu ya!'); return; }
-  if(currentIdx<9){ currentIdx++; checked=false; renderQ(); }
-  else finishQuiz();
+function nextQ(){ if(answers[currentIdx]===null){ alert('Pilih jawaban dulu ya!'); return; } if(currentIdx<9){ currentIdx++; checked=false; renderQ(); } else finishQuiz(); }
+function showConfetti(){
+  const c=document.getElementById('confetti'); c.style.display='block'; c.innerHTML='';
+  for(let i=0;i<60;i++){ const s=document.createElement('div'); s.style.cssText=`position:absolute;left:${Math.random()*100}%;top:-10px;width:10px;height:10px;background:${['#0A2A5E','#E11D2F','#FFC107','#10B981'][i%4]};border-radius:${i%2?'50%':'2px'};animation:fall ${1.5+Math.random()}s linear forwards;transform:rotate(${Math.random()*360}deg)`; c.appendChild(s); }
+  const st=document.createElement('style'); st.textContent='@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}'; document.head.appendChild(st);
+  setTimeout(()=>{ c.style.display='none'; },2500);
 }
 function finishQuiz(){
   clearInterval(timerInt);
@@ -428,25 +427,18 @@ function finishQuiz(){
   document.getElementById('resultScore').textContent = Math.round(score/10);
   document.getElementById('resultCircle').style.setProperty('--p', (score)+'%');
   document.getElementById('resCorrect').textContent=correct; document.getElementById('resWrong').textContent=10-correct; document.getElementById('resTime').textContent=`${mm}:${ss}`;
-  let title='', desc='';
-  if(score>=90){ title='🏆 Luar Biasa!'; desc=`Nilai kamu ${Math.round(score/10)}/100. Kamu sudah siap ujian! Pertahankan ya, ${user.name}!`; }
-  else if(score>=70){ title='🎉 Hebat!'; desc=`Nilai kamu ${Math.round(score/10)}/100. Sedikit lagi sempurna. Cek pembahasan soal yang salah ya!`; }
-  else if(score>=50){ title='💪 Terus Semangat!'; desc=`Nilai kamu ${Math.round(score/10)}/100. Sudah bagus, yuk belajar lagi bagian yang salah.`; }
-  else { title='📚 Jangan Menyerah!'; desc=`Nilai kamu ${Math.round(score/10)}/100. Baca pembahasan di bawah, lalu coba lagi. Kamu pasti bisa!`; }
-  document.getElementById('resultTitle').textContent=title; document.getElementById('resultDesc').textContent=desc;
-  const rev=document.getElementById('reviewList'); rev.innerHTML='<h3 style="margin:12px 0">📋 Pembahasan Semua Soal</h3>';
-  currentQs.forEach((q,i)=>{
-    const ok=answers[i]===q.a; const div=document.createElement('div'); div.className='review-item '+(ok?'correct':'wrong');
-    div.innerHTML=`<b>${i+1}. ${q.q} ${ok?'✅':'❌'}</b><p>Jawaban kamu: <b>${answers[i]!==null?q.opts[answers[i]]:'Tidak dijawab'}</b> • Jawaban benar: <b>${q.opts[q.a]}</b><br>💡 ${q.ex}</p>`;
-    rev.appendChild(div);
-  });
+  let title='', desc='', emoji='';
+  if(score>=90){ title='🏆 JUARA KELAS!'; desc=`Nilai kamu ${Math.round(score/10)}/100. Kamu dapat ⭐⭐⭐! Pertahankan ya, ${user.name}!`; emoji='🏆'; showConfetti(); }
+  else if(score>=70){ title='🎉 Hebat!'; desc=`Nilai kamu ${Math.round(score/10)}/100. Dapat ⭐⭐! Sedikit lagi juara kelas.`; emoji='🎉'; }
+  else if(score>=50){ title='💪 Terus Semangat!'; desc=`Nilai kamu ${Math.round(score/10)}/100. Dapat ⭐! Yuk belajar lagi bagian yang salah.`; emoji='💪'; }
+  else { title='📚 Jangan Menyerah!'; desc=`Nilai kamu ${Math.round(score/10)}/100. Baca pembahasan di bawah, lalu coba lagi. Kamu pasti bisa!`; emoji='📚'; }
+  document.getElementById('resultTitle').textContent=title; document.getElementById('resultDesc').textContent=desc; document.getElementById('resultEmoji').textContent=emoji;
+  const rev=document.getElementById('reviewList'); rev.innerHTML='<h3 style="margin:12px 0;color:var(--navy)">📋 Pembahasan Semua Soal</h3>';
+  currentQs.forEach((q,i)=>{ const ok=answers[i]===q.a; const div=document.createElement('div'); div.className='review-item '+(ok?'correct':'wrong'); div.innerHTML=`<b>${i+1}. ${q.q} ${ok?'✅':'❌'}</b><p>Jawaban kamu: <b>${answers[i]!==null?q.opts[answers[i]]:'Tidak dijawab'}</b> • Jawaban benar: <b>${q.opts[q.a]}</b><br>💡 ${q.ex}</p>`; rev.appendChild(div); });
   window.scrollTo({top:0,behavior:'smooth'});
 }
 function retryQuiz(){ startQuiz(currentMapel, mode); }
-function shareResult(){
-  const txt=`Nilai ${user.name} di BelajarKu — ${currentMapel} Kelas 9: ${Math.round((progress[currentMapel]?.score||0)/10)}/100. Ayo belajar bareng!`;
-  if(navigator.share){ navigator.share({text:txt}).catch(()=>{}); } else { navigator.clipboard.writeText(txt).then(()=>alert('Nilai tersalin! Tempel di WA ya.')); }
-}
+function shareResult(){ const txt=`Nilai ${user.name} di BelajarKu SMP — ${currentMapel} Kelas 9: ${Math.round((progress[currentMapel]?.score||0)/10)}/100. Ayo belajar bareng!`; if(navigator.share){ navigator.share({text:txt}).catch(()=>{}); } else { navigator.clipboard.writeText(txt).then(()=>alert('Nilai tersalin! Tempel di WA ya.')); } }
 if(!user.name){ setTimeout(()=>openModal('nameModal'),600); }
 updateHome();
 </script>
